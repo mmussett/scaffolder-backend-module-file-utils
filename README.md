@@ -1,9 +1,10 @@
 # @internal/plugin-scaffolder-backend-module-file-utils
 
-The file-utils module for [@backstage/plugin-scaffolder-backend](https://www.npmjs.com/package/@backstage/plugin-scaffolder-backend).
+# Intro
+Welcome to the file-utils scaffolder actions.
 
-_This plugin was created through the Backstage CLI_
-# scaffolder-backend-module-file-utils
+This contains a collection of actions to use in scaffolder templates:
+
 
 # Installing:
 
